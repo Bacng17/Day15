@@ -1,0 +1,79 @@
+﻿/* ===== GENERAL RESET ===== */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: "Segoe UI", Arial;
+}
+
+/* ===== MAIN LAYOUT WRAPPER ===== */
+#layoutSidenav {
+    display: flex;
+    height: 100%;
+}
+
+/* ===== SIDEBAR ===== */
+#layoutSidenav_nav {
+    width: 230px; /* sidebar width */
+    background-color: #212529; /* dark */
+    color: #adb5bd;
+    position: fixed;
+    top: 50px;
+    left: 0;
+    height: 100vh;
+    overflow-y: auto;
+    padding-top: 20px;
+}
+
+/* Sidebar titles */
+.sidebar-heading {
+    padding: 10px 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #6c757d;
+}
+
+/* Sidebar links */
+.sb-nav-link {
+    display: flex;
+    align-items: center;
+    color: #ced4da;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 0.95rem;
+}
+
+    .sb-nav-link:hover {
+        background-color: #343a40;
+        color: #ffffff;
+    }
+
+    /* Icons spacing */
+    .sb-nav-link i {
+        margin-right: 10px;
+    }
+
+/* Login text */
+.sidebar-footer {
+    padding: 20px;
+    font-size: 0.85rem;
+    color: #ced4da;
+}
+
+/* ===== CONTENT AREA ===== */
+#layoutSidenav_content {
+    margin-left: 230px; /* same as sidebar width */
+    padding: 90px;
+    width: calc(100% - 230px);
+    min-height: 100vh;
+    background: #f8f9fa;
+}
+
+main {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
